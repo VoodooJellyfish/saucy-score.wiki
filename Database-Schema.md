@@ -1,1 +1,1 @@
-![](https://github.com/VoodooJellyfish/saucy-score/blob/main/sauceDiagram.png)
+![](https://github.com/VoodooJellyfish/saucy-score/blob/main/visuals/sauceDiagram.png)
